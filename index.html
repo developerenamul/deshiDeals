@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deshi Deals</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <main>
+      <section id="banner"></section>
+
+      <section
+        id="products-container"
+        class="w-11/12 py-10 grid grid-cols-12 gap-8 mx-auto"
+      >
+        <section id="product-box" class="col-span-9">
+          <h2 class="font-bold text-2xl mb-5">KitchenWare</h2>
+          <section id="kitchenware" class="grid grid-cols-3 gap-4">
+            <div class="card bg-base-100 p-3 shadow-sm">
+              <figure class="px-10 pt-10 bg-slate-300">
+                <img
+                  src="./assets/kitchen-1.png"
+                  alt="Shoes"
+                  class="rounded-xl"
+                />
+              </figure>
+              <div class="card-body items-center text-center">
+                <p>⭐⭐⭐⭐</p>
+                <h2 class="card-title">kitchen Spoons</h2>
+                <h4>150.20</h4>
+              </div>
+              <div class="card-actions">
+                <button class="btn btn-primary w-full">Buy Now</button>
+              </div>
+            </div>
+            <div class="card bg-base-100 p-3 shadow-sm">
+              <figure class="px-10 pt-10 bg-slate-300">
+                <img
+                  src="./assets/kitchen-2.png"
+                  alt="Shoes"
+                  class="rounded-xl"
+                />
+              </figure>
+              <div class="card-body items-center text-center">
+                <p>⭐⭐⭐⭐</p>
+                <h2 class="card-title">kitchen rooti maker</h2>
+                <h4>200.40</h4>
+              </div>
+              <div class="card-actions">
+                <button class="btn btn-primary w-full">Buy Now</button>
+              </div>
+            </div>
+            <div class="card bg-base-100 p-3 shadow-sm">
+              <figure class="px-10 pt-10 bg-slate-300">
+                <img
+                  src="./assets/furniture-3.png"
+                  alt="Shoes"
+                  class="rounded-xl"
+                />
+              </figure>
+              <div class="card-body items-center text-center">
+                <p>⭐⭐⭐⭐</p>
+                <h2 class="card-title">kitchen rice cooker</h2>
+                <h4>500.40</h4>
+              </div>
+              <div class="card-actions">
+                <button class="btn btn-primary w-full">Buy Now</button>
+              </div>
+            </div>
+          </section>
+          <h2 class="font-bold text-2xl mb-5">SportsWare</h2>
+          <section id="sportsWare" class="grid grid-cols-3 gap-4">
+            <div class="card bg-base-100 p-3 shadow-sm">
+              <figure class="px-10 pt-10 bg-slate-300">
+                <img
+                  src="./assets/sports-1.png"
+                  alt="Shoes"
+                  class="rounded-xl"
+                />
+              </figure>
+              <div class="card-body items-center text-center">
+                <p>⭐⭐⭐⭐</p>
+                <h2 class="card-title">Black cap</h2>
+                <h4>150.20</h4>
+              </div>
+              <div class="card-actions">
+                <button class="btn btn-primary w-full">Buy Now</button>
+              </div>
+            </div>
+            <div class="card bg-base-100 p-3 shadow-sm">
+              <figure class="px-10 pt-10 bg-slate-300">
+                <img
+                  src="./assets/sports-2.png"
+                  alt="Shoes"
+                  class="rounded-xl"
+                />
+              </figure>
+              <div class="card-body items-center text-center">
+                <p>⭐⭐⭐⭐</p>
+                <h2 class="card-title">full jersey</h2>
+                <h4>850.00</h4>
+              </div>
+              <div class="card-actions">
+                <button class="btn btn-primary w-full">Buy Now</button>
+              </div>
+            </div>
+            <div class="card bg-base-100 p-3 shadow-sm">
+              <figure class="px-10 pt-10 bg-slate-300">
+                <img
+                  src="./assets/sports-3.png"
+                  alt="Shoes"
+                  class="rounded-xl"
+                />
+              </figure>
+              <div class="card-body items-center text-center">
+                <p>⭐⭐⭐⭐</p>
+                <h2 class="card-title">special sneakers</h2>
+                <h4>1500.40</h4>
+              </div>
+              <div class="card-actions">
+                <button class="btn btn-primary w-full">Buy Now</button>
+              </div>
+            </div>
+          </section>
+        </section>
+        <aside id="cart-box" class="col-span-3 bg-white p-3">
+          <div class="">
+            <h4 class="mb-2">Have a coupon?</h4>
+            <div class="join">
+              <input class="input join-item" placeholder="Coupon Code" />
+              <button class="btn join-item rounded-r-full">Apply</button>
+            </div>
+          </div>
+          <div id="cart-container" class="my-4"></div>
+          <div class="price">
+            <h2 class="font-bold">
+              Total Price : <span id="total-price">0</span>
+            </h2>
+            <h2 class="font-bold">
+              Total Quantity : <span id="total-quantity">0</span>
+            </h2>
+            <button class="btn btn-primary w-full mt-3" id="clear-data">
+              Clear all
+            </button>
+          </div>
+        </aside>
+      </section>
+    </main>
+    <!-- script file -->
+    <script src="app.js"></script>
+  </body>
+</html>
